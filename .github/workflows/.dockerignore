@@ -1,0 +1,17 @@
+.git
+.github
+.gitignore
+.gcloudignore
+__pycache__
+**/__pycache__
+.venv
+venv
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+*.pem
+*.key
+secrets/
+credentials.json
+gha-creds-*.json
