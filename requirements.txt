@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+psycopg[binary]>=3.2,<4

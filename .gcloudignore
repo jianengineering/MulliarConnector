@@ -1,0 +1,12 @@
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+*.pem
+*.key
+secrets/
